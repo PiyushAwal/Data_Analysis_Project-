@@ -1,0 +1,39 @@
+from scipy.stats import binom
+
+# Parameters
+n = 10   # number of trials
+p = 0.5  # probability of success
+k = 3    # number of successes
+
+# Probability of exactly 3 successes
+prob = binom.pmf(k, n, p)
+print("P(X=3) =", prob)
+
+# Cumulative probability of <= 3 successes
+cum_prob = binom.cdf(3, n, p)
+print("P(X<=3) =", cum_prob)
+
+
+
+from itertools import combinations
+count =0
+data=["apple","banana","orange"]
+fruit=["apple","orange","banana"]
+com=combinations(fruit,2)
+for i in list(com):
+    print(i)
+    count+=1
+print("combinations:",count)
+
+
+from itertools import permutations
+count = 0
+data=["apple","banana","orange"]
+perm=permutations(data,2)
+for i in list(perm):
+    print(i)
+    count+=1
+print("permutations",count)
+    
+
+    
